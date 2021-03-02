@@ -2,6 +2,8 @@
 
 * Since our container is running, we should be able to access our Rails application. The EC2 instance should have a publicly accessible IP address.
 
+![](https://websystems3.s3.amazonaws.com/Screenshot+(89).png)
+
 * We're going to the plugin that Ipaddress in the browser, it displays the index page listing out all the users from the database along with links: clicking on a user name displays the photos for that user.
 
 # This project has three outcome links(pages).
