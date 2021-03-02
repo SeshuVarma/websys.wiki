@@ -57,9 +57,9 @@ And press Allocate elastic Ip addresses. Right-click on that address item, and s
 
 ![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
 
-![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
+![](https://websystems3.s3.amazonaws.com/associate+elastic+ip+address.png)
 
-![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
+![](https://websystems3.s3.amazonaws.com/elastic+ip.png)
 
 The instance is now binded with a “static” IP address. This can stop/restart at any time without changing our public IP address.
 
@@ -67,6 +67,6 @@ The instance is now binded with a “static” IP address. This can stop/restart
 
 * EC2 is a service that allows us to provision the VPC's whereas Elastic Beanstalk is an abstraction layer that provides certain features on top of EC2
 * In EC2 user has full control over the machine and hence need to take care of setting up security groups and load balancer whereas in Elastic Beanstalk all this comes as automated and the user just need to focus on the application rather the infrastructure.
-* If you need more details on the implementation please refer to the below links which I used as a reference.[Reference](https://dev.to/farleyknight/how-to-deploy-a-rails-application-to-aws-with-docker-part-3-goh)
+* If you need more details on the implementation please refer to the below links which I used as a reference. [Reference](https://dev.to/farleyknight/how-to-deploy-a-rails-application-to-aws-with-docker-part-3-goh)
 
 # End
