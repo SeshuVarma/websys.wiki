@@ -12,4 +12,4 @@ https://youtu.be/tbk73Dyc0Yw
 
 ### 4) show in browser bringing up PhotoSite 2 urls now deployed on AWS and working
 
-https://youtu.be/h8RtThiistA
+https://youtu.be/xDAR5zgrNQk
