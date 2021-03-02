@@ -7,8 +7,8 @@ In this project, we will create a Ruby on Rails application that implements only
 * [Dockerize a Photosite rails application](https://github.com/SeshuVarma/websys/wiki/Dockerize-a-Photosite-rails-application)
 * [Demonstration of Launching Ec2 instance.](https://github.com/SeshuVarma/websys/wiki/Demonstration-of-Launching-Ec2-instance.)
 * [Demonstration of Application working successfully deployed](https://github.com/SeshuVarma/websys/wiki/Demonstration-of-Application-working-successfully-deployed-via-Docker-on-Ec2)
-[Discussion of anything NOT working](https://github.com/SeshuVarma/websys/wiki/Discussion-of-anything-NOT-working)
-[Special ISSUE 1 - what happens when an instance stops running??](https://github.com/SeshuVarma/websys/wiki/Special-Issues-solutions)
+* [Discussion of anything NOT working](https://github.com/SeshuVarma/websys/wiki/Discussion-of-anything-NOT-working)
+* [Special ISSUE 1 - what happens when an instance stops running??](https://github.com/SeshuVarma/websys/wiki/Special-Issues-solutions)
 
 
 # 1. Youtube Walkthrough
