@@ -67,6 +67,6 @@ The instance is now binded with a “static” IP address. This can stop/restart
 
 * EC2 is a service that allows us to provision the VPC's whereas Elastic Beanstalk is an abstraction layer that provides certain features on top of EC2
 * In EC2 user has full control over the machine and hence need to take care of setting up security groups and load balancer whereas in Elastic Beanstalk all this comes as automated and the user just need to focus on the application rather the infrastructure.
-* If you need more details on the implementation please refer to the below links which I used as a reference. 
+* If you need more details on the implementation please refer to the below links which I used as a reference.[Reference](https://dev.to/farleyknight/how-to-deploy-a-rails-application-to-aws-with-docker-part-3-goh)
 
 # End
