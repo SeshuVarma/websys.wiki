@@ -8,7 +8,7 @@ https://youtu.be/ds0KlPhcrcE
 
 ### 3) show setup of EC2 instance with PhotoSite files on S3
 
-https://youtu.be/0iT13y3Mhws
+https://youtu.be/tbk73Dyc0Yw
 
 ### 4) show in browser bringing up PhotoSite 2 urls now deployed on AWS and working
 
