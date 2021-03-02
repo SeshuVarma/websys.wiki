@@ -55,6 +55,12 @@ And press Allocate elastic Ip addresses. Right-click on that address item, and s
 
 ![](https://websystems3.s3.amazonaws.com/associating+elastic+ip+setting.png)
 
+![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
+
+![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
+
+![](https://websystems3.s3.amazonaws.com/68747470733a2f2f70686f746f7369746570726f6a6563746c61786d616e2e73332e616d617a6f6e6177732e636f6d2f497373756532322e706e67.png)
+
 The instance is now binded with a “static” IP address. This can stop/restart at any time without changing our public IP address.
 
 # Elasticbeanstalk vs Ec2
