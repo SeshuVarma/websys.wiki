@@ -2,7 +2,14 @@
 
 In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into a SQL-Lite database.
 
-[Youtube Walkthrough](https://github.com/SeshuVarma/websys/wiki#1-youtube-walkthrough)
+* [Youtube Walkthrough](https://github.com/SeshuVarma/websys/wiki#1-youtube-walkthrough)
+* [Develop the Photosite app with the image files stored in AWS S3 services.](https://github.com/SeshuVarma/websys/wiki#2-develop-the-photosite-app-with-the-image-files-stored-in-aws-s3-services)
+* [Dockerize a Photosite rails application](https://github.com/SeshuVarma/websys/wiki/Dockerize-a-Photosite-rails-application)
+* [Demonstration of Launching Ec2 instance.](https://github.com/SeshuVarma/websys/wiki/Demonstration-of-Launching-Ec2-instance.)
+* [Demonstration of Application working successfully deployed](https://github.com/SeshuVarma/websys/wiki/Demonstration-of-Application-working-successfully-deployed-via-Docker-on-Ec2)
+[Discussion of anything NOT working](https://github.com/SeshuVarma/websys/wiki/Discussion-of-anything-NOT-working)
+[Special ISSUE 1 - what happens when an instance stops running??](https://github.com/SeshuVarma/websys/wiki/Special-Issues-solutions)
+
 
 # 1. Youtube Walkthrough
 
