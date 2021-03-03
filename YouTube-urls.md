@@ -1,6 +1,6 @@
 ### 1) show setup of EC2 instance with Ruby on Rails 
 
-https://youtu.be/tTtqXBps0KI
+Introduction:- https://youtu.be/tTtqXBps0KI
 
 ### 2) show AWS console where we deploy EC2 instance
 
