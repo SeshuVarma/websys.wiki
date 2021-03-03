@@ -6,6 +6,8 @@ https://youtu.be/tTtqXBps0KI
 
 https://youtu.be/d9om7kRkus8
 
+Docker setup:- https://youtu.be/Su47WxUDmDY
+
 ### 3) show setup of EC2 instance with PhotoSite files on S3
 
 https://youtu.be/tbk73Dyc0Yw
