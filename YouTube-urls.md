@@ -1,6 +1,6 @@
-### 1) show setup of EC2 instance with Ruby on Rails 
+### 1) Introduction and purpose of the project and setup of EC2 instance with Ruby on Rails 
 
-Introduction:- https://youtu.be/tTtqXBps0KI
+https://youtu.be/tTtqXBps0KI
 
 ### 2) show AWS console where we deploy EC2 instance
 
